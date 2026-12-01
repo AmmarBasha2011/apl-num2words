@@ -1,0 +1,20 @@
+{
+  "name": "num2words",
+  "package": "num2words",
+  "version": "1.0.0",
+  "title": "مكتبة num2words — الأرقام إلى كلمات للغة APL",
+  "description": "الأرقام إلى كلمات. كلمات عربية للغة APL تلف حزمة num2words.",
+  "entry": "num2words_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "num2words"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "num2words"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-num2words"
+}
