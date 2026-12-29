@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة num2words للغة APL
 
 الأرقام إلى كلمات. كلمات عربية للغة APL تلف حزمة Python الحقيقية `num2words`.
